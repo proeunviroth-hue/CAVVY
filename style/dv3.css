@@ -1,0 +1,280 @@
+.flex1{
+    width: 80%;
+    height: 700px;
+    margin: auto;
+    display: flex;
+}
+.flex1 .detail{
+    width: 20%;
+    height: 700px;
+}
+.detail .box{
+    width: 80%;
+    height: 150px;
+    margin: 15px auto;
+}
+.box img{
+    width: 100%;
+    height: 100%;
+}
+
+.body{
+    width: 50%;
+    height: auto;
+    margin: 0px 15px;
+   
+}
+
+
+.body img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    
+}
+.flex1 .price{
+    width: 30%;
+    height: 700px;
+    font-size: 20px;
+}
+.flex1 .price .pric {
+    font-size: 30px;
+    padding: 20px 20px;
+    text-align: center;
+}
+.bor{
+    border: 2px solid red;
+    background-color: transparent;
+    border-radius: 5px 5px;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+.pic-small{
+    width: 50%;
+    height: 250px;
+    margin-top: 10px;
+
+}
+.pic-small .img{
+    width: 98%;
+    height: 220px;
+    border: 2px solid black;
+    margin-top: 5px;
+    
+}
+.pic-small .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.size{
+    width: 100%;
+    height: 500px;
+}
+.size p{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+button {
+  background-color: #ffffff;
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 0.5rem;
+  color: #111827;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  -webkit-box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-touch-action: manipulation;
+  touch-action: manipulation;
+  margin: 0px 10px;
+}
+
+button:hover {
+  background-color: #f9fafb;
+}
+
+button:focus {
+  outline: 2px solid red;
+  outline-offset: 2px;
+}
+
+button:focus-visible {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+.button {
+    margin: auto;
+    width: 100%;
+  --height: 100%;
+  --tooltip-height: 35px;
+  --tooltip-width: 90px;
+  --gap-between-tooltip-to-button: 18px;
+  --button-color: rgb(241, 76, 76);
+  --tooltip-color: #fff;
+  width: var(--width);
+  height: var(--height);
+  background: var(--button-color);
+  position: relative;
+  text-align: center;
+  border-radius: 0.45em;
+  font-family: "Arial";
+  transition: background 0.3s;
+}
+
+.button::before {
+  position: absolute;
+  content: attr(data-tooltip);
+  width: var(--tooltip-width);
+  height: var(--tooltip-height);
+  background-color: red;
+  font-size: 0.9rem;
+  color: #fff;
+  border-radius: .25em;
+  line-height: var(--tooltip-height);
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) + 10px);
+  left: calc(50% - var(--tooltip-width) / 2);
+}
+
+.button::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: red;
+  left: calc(50% - 10px);
+  bottom: calc(100% + var(--gap-between-tooltip-to-button) - 10px);
+}
+
+.button::after,.button::before {
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-wrapper,.text,.icon {
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  color: #fff;
+}
+.buy{
+    width: 80%;
+    height: 50px;
+    margin-top: 30px;
+}
+.text {
+  top: 0
+}
+
+.text,.icon {
+  transition: top 0.5s;
+}
+
+.icon {
+  color: #fff;
+  top: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.button:hover {
+  background: red;
+}
+
+.button:hover .text {
+  top: -100%;
+}
+
+.button:hover .icon {
+  top: 0;
+}
+
+.button:hover:before,.button:hover:after {
+  opacity: 1;
+  visibility: visible;
+}
+
+.button:hover:after {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) - 20px);
+}
+
+.button:hover:before {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fooder{
+    width: 80%;
+    height: 300px;
+    background-color: white;
+    margin: auto;
+    margin-top: 0px;
+    display: flex;
+}
+.fooder .qr-code{
+    width: 20%;
+    height: 200px;
+    background-color: white;
+    margin-top: 50px;
+}
+.fooder .qr-code b{
+    font-size: 20px;
+}
+.fooder .qr-code p{
+    font-size: 20px;
+    padding: 10px 0px;
+
+}
+
+.fooder .qr-code img{
+    width: 130px;
+    height: 130px;
+    
+}
+hr{
+    width: 80%;
+    margin: auto;
+}
+.end{
+    width: 80%;
+    font-size: 15px;
+    padding: 20px 0px;
+    text-align: end; 
+    margin: auto;
+}

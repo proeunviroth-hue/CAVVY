@@ -1,0 +1,374 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(244, 240, 240);
+}
+header{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 5px 180px;
+    border: 1px solid gainsboro;
+}
+header a img{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+header input{
+    width: 600px;
+    height: 35px;
+    font-weight: 700;
+    padding-left: 20px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background: rgb(222, 222, 222);
+    border: none;
+}
+header input:focus{
+    outline: none;
+}
+header div button{
+    padding: 9.5px 15px;
+    background: rgb(154, 154, 154);
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+h1{
+    color: red;
+    font-weight: 800;
+}
+
+
+main{
+    width: 80%;
+    padding: 70px 0px 0px 0px;
+    margin: auto;
+}
+main section{
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(2, 1fr);
+    line-height: 20px;
+}
+.electronic-rice{
+    width: 650px;
+    display: flex;
+    gap: 10px;
+    margin: 10px auto;
+    overflow-x: scroll;
+}
+.electronic-rice img{
+    width: 110px;
+    height: 120px;
+    border-radius: 10px;
+}
+.focus{
+    width: 95%;
+    height: 520px;
+    margin: 0px auto 50px auto;
+}
+section article{
+    background: white;
+    padding: 10px;
+}
+main section article i{
+    font-size: 25px;
+    color: #6565ff;
+    padding: 15px 10px 15px 0px;
+}
+.instock-chioce{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.instock-chioce div button{
+    margin: 10px 0px;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+}
+.bt-instock{
+    background: gainsboro;
+}
+.bt-chioce{
+    background: red;
+    color: white;
+}
+hr{
+    border: 1px solid gainsboro;
+    margin: 10px 0px;
+}
+article h4{
+    padding: 10px 0px;
+}
+article div div img{
+    width: 60px;
+    height: 70px;
+    border-radius: 10px;
+}
+article .two-img{
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+}
+article div .parent{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.parent div button{
+    background: green;
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.two-img img{
+    width: 60px;
+    height: 70px;
+    border-radius: 10px;
+}
+.two-img p{
+    font-size: small;
+    color: gray;
+}
+.two-img button{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid red;
+}
+.available3{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.available3 p{
+    color: black;
+    text-align: center;
+}
+.available3 img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.top1{
+    background: white;
+    width: 80%;
+    margin: 10px auto;
+    padding: 20px 10px;
+}
+.yian{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+.yian img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.fulfilment{
+    display: flex;
+    justify-content: space-between;
+    text-align:center;
+    padding: 5px;
+}
+.color-gray{
+    color: gray;
+}
+.top1 button{
+    padding: 10px 30px;
+    margin: 20px 10px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 1px solid red;
+    color: red;
+    background: white;
+    margin-bottom: 0px;
+}
+.top2{
+    background: white;
+    width: 80%;
+    margin: 10px auto;
+    padding: 20px 10px;
+}
+.top2 i{
+    color: red;
+}
+.left-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.i-discription{
+    width: 80%;
+    margin: 10px auto;
+}
+.top3{
+    width: 80%;
+    background: white;
+    margin: auto;
+    padding: 20px 20px 20px 40px;
+    font-size: 14px;
+}
+.top4{
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.top4 .add{
+    background: rgb(255, 209, 209);
+    padding: 20px;
+    color: red;
+    font-weight: bold;
+}
+.top4 .buy{
+    background: red;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}
+.product{
+    width: 80%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+.head1{
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.head1 p{
+    padding-left: 5px;
+}
+.head1 .green{
+    color: green;
+    font-weight: bold;
+}
+.head1 .red{
+    color: red;
+    font-weight: bold;
+}
+.head1 img{
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+
+
+.head2{
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.head2 p{
+    padding-left: 5px;
+}
+.head2 .green{
+    color: green;
+    font-weight: bold;
+}
+.head2 .red{
+    color: red;
+    font-weight: bold;
+}
+.head2 img{
+    width: 100%;
+    height: 220px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+
+
+.head3{
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.head3 p{
+    padding-left: 5px;
+}
+.head3 .green{
+    color: green;
+    font-weight: bold;
+}
+.head3 .red{
+    color: red;
+    font-weight: bold;
+}
+.head3 img{
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+
+
+footer{
+    width: 100%;
+    background: rgb(218, 218, 218);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+table{
+    width: 90%;
+    height: 150px;
+    font-size: 14px;
+    text-align: center;
+    margin: 0px 10px 0px auto;
+}
+tr, th, td{
+    text-align: left;
+    padding-left: 80px;
+}
+table a{
+    color: rgb(73, 73, 73);
+}
+.downloard-app{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+}
+.image-downloard{
+    width: 100;
+    margin: 10px auto 30px auto;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+}
+.image-downloard img{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+}
+.bottom{
+    text-align: center;
+    padding-bottom: 20px;
+}
